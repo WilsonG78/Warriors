@@ -1,0 +1,400 @@
+{
+  "format_version": 1,
+  "name": "kokenhausen-pilot-skirmish",
+  "seed": 42,
+  "dt": 0.1,
+  "duration": 240,
+  "sample_interval": 2,
+  "command_delay": 0.5,
+  "report_interval": 1,
+  "break_fraction": 0.5,
+  "trajectory": true,
+  "diagnostics": false,
+  "map": {
+    "width": 520,
+    "height": 360,
+    "obstacles": []
+  },
+  "profile": {
+    "fatigueMove": 0.002,
+    "fatigueFight": 0.005,
+    "fatigueRecover": 0.01,
+    "casualtyShock": 0.035,
+    "moraleRecover": 0.006,
+    "supportRecovery": 0.001
+  },
+  "profiles": {
+    "hussar": {
+      "attributes": {
+        "radius": 0.6,
+        "speed": 4,
+        "turnRate": 1.6,
+        "perception": 55,
+        "initialMorale": 0.85,
+        "panicThreshold": 0.22
+      },
+      "melee": {
+        "range": 2,
+        "interval": 1.5,
+        "hitProbability": 0.16
+      },
+      "mounted": {
+        "acceleration": 2,
+        "chargeMinSpeed": 2.5,
+        "chargeHitBonus": 0.15
+      }
+    },
+    "reiter": {
+      "attributes": {
+        "radius": 0.6,
+        "speed": 3,
+        "turnRate": 1.6,
+        "perception": 55,
+        "initialMorale": 0.85,
+        "panicThreshold": 0.22
+      },
+      "melee": {
+        "range": 1.5,
+        "interval": 1.5,
+        "hitProbability": 0.12
+      },
+      "ranged": {
+        "minRange": 3,
+        "range": 40,
+        "preferredRange": 30,
+        "interval": 10,
+        "hitProbability": 0.12,
+        "ammunition": 18,
+        "keepDistance": true
+      },
+      "mounted": {
+        "acceleration": 2,
+        "chargeMinSpeed": 2.5,
+        "chargeHitBonus": 0
+      }
+    },
+    "infantry": {
+      "attributes": {
+        "speed": 1.2,
+        "perception": 65,
+        "initialMorale": 0.8
+      },
+      "melee": {
+        "range": 1.15,
+        "interval": 2,
+        "hitProbability": 0.1
+      },
+      "ranged": {
+        "minRange": 3,
+        "range": 50,
+        "preferredRange": 40,
+        "interval": 12,
+        "hitProbability": 0.12,
+        "ammunition": 16,
+        "keepDistance": false
+      }
+    },
+    "gun_proxy": {
+      "attributes": {
+        "radius": 0.7,
+        "speed": 0.05,
+        "turnRate": 0.5,
+        "perception": 150,
+        "casualtyShock": 0.01,
+        "initialMorale": 0.8
+      },
+      "melee": null,
+      "ranged": {
+        "minRange": 10,
+        "range": 140,
+        "preferredRange": 120,
+        "interval": 20,
+        "hitProbability": 0.35,
+        "ammunition": 12,
+        "keepDistance": false
+      }
+    }
+  },
+  "units": [
+    {
+      "id": 0,
+      "side": 0,
+      "name": "Commonwealth left cavalry",
+      "profile": "hussar",
+      "count": 100,
+      "columns": 16,
+      "spacing": 1.4,
+      "position": [
+        180,
+        110
+      ],
+      "orientation": 0,
+      "rally": [
+        10,
+        110
+      ],
+      "historical_category_strength": 1000
+    },
+    {
+      "id": 1,
+      "side": 0,
+      "name": "Commonwealth right cavalry",
+      "profile": "hussar",
+      "count": 130,
+      "columns": 16,
+      "spacing": 1.4,
+      "position": [
+        180,
+        250
+      ],
+      "orientation": 0,
+      "rally": [
+        10,
+        250
+      ],
+      "historical_category_strength": 1300
+    },
+    {
+      "id": 2,
+      "side": 0,
+      "name": "Commonwealth reserve",
+      "profile": "hussar",
+      "count": 60,
+      "columns": 13,
+      "spacing": 1.4,
+      "position": [
+        100,
+        180
+      ],
+      "orientation": 0,
+      "rally": [
+        10,
+        180
+      ],
+      "historical_category_strength": 600
+    },
+    {
+      "id": 3,
+      "side": 0,
+      "name": "Commonwealth infantry",
+      "profile": "infantry",
+      "count": 30,
+      "columns": 16,
+      "spacing": 0.85,
+      "position": [
+        150,
+        180
+      ],
+      "orientation": 0,
+      "rally": [
+        10,
+        180
+      ],
+      "historical_category_strength": 300
+    },
+    {
+      "id": 4,
+      "side": 0,
+      "name": "Commonwealth guns (proxies)",
+      "profile": "gun_proxy",
+      "count": 1,
+      "columns": 1,
+      "spacing": 3,
+      "position": [
+        190,
+        180
+      ],
+      "orientation": 0,
+      "rally": [
+        10,
+        180
+      ],
+      "historical_category_strength": 9
+    },
+    {
+      "id": 5,
+      "side": 1,
+      "name": "Swedish right cavalry",
+      "profile": "reiter",
+      "count": 200,
+      "columns": 16,
+      "spacing": 1.4,
+      "position": [
+        310,
+        110
+      ],
+      "orientation": 3.141592653589793,
+      "rally": [
+        510,
+        110
+      ],
+      "historical_category_strength": 2000
+    },
+    {
+      "id": 6,
+      "side": 1,
+      "name": "Swedish left cavalry",
+      "profile": "reiter",
+      "count": 200,
+      "columns": 16,
+      "spacing": 1.4,
+      "position": [
+        310,
+        250
+      ],
+      "orientation": 3.141592653589793,
+      "rally": [
+        510,
+        250
+      ],
+      "historical_category_strength": 2000
+    },
+    {
+      "id": 7,
+      "side": 1,
+      "name": "Swedish infantry",
+      "profile": "infantry",
+      "count": 90,
+      "columns": 16,
+      "spacing": 0.85,
+      "position": [
+        330,
+        180
+      ],
+      "orientation": 3.141592653589793,
+      "rally": [
+        510,
+        180
+      ],
+      "historical_category_strength": 900
+    },
+    {
+      "id": 8,
+      "side": 1,
+      "name": "Swedish guns (proxies)",
+      "profile": "gun_proxy",
+      "count": 2,
+      "columns": 2,
+      "spacing": 3,
+      "position": [
+        290,
+        180
+      ],
+      "orientation": 3.141592653589793,
+      "rally": [
+        510,
+        180
+      ],
+      "historical_category_strength": 17
+    }
+  ],
+  "orders": [
+    {
+      "unit": 0,
+      "type": "Engage",
+      "target": [
+        310,
+        110
+      ],
+      "time": 5
+    },
+    {
+      "unit": 1,
+      "type": "Engage",
+      "target": [
+        310,
+        250
+      ],
+      "time": 5
+    },
+    {
+      "unit": 2,
+      "type": "Engage",
+      "target": [
+        240,
+        110
+      ],
+      "time": 35
+    },
+    {
+      "unit": 3,
+      "type": "Engage",
+      "target": [
+        260,
+        180
+      ],
+      "time": 12
+    },
+    {
+      "unit": 5,
+      "type": "Engage",
+      "target": [
+        180,
+        110
+      ],
+      "time": 0
+    },
+    {
+      "unit": 6,
+      "type": "Engage",
+      "target": [
+        180,
+        250
+      ],
+      "time": 0
+    },
+    {
+      "unit": 7,
+      "type": "Engage",
+      "target": [
+        230,
+        180
+      ],
+      "time": 0
+    }
+  ],
+  "historical_metadata": {
+    "battle": "Kokenhausen / Koknese",
+    "date": "1601-06-23",
+    "sources": [
+      {
+        "url": "https://www.mimuw.edu.pl/~vua/files/waniek2014petro.pdf",
+        "sections": [
+          "III-C",
+          "IV-A",
+          "V"
+        ]
+      },
+      {
+        "url": "https://www.ifaamas.org/Proceedings/aamas2014/aamas/p1407.pdf",
+        "section": "3"
+      }
+    ],
+    "strength_basis": {
+      "commonwealth_cavalry": 2900,
+      "commonwealth_infantry": 300,
+      "commonwealth_guns": 9,
+      "swedish_cavalry": 4000,
+      "swedish_infantry": 900,
+      "swedish_guns": 17
+    },
+    "agent_fraction": 0.1,
+    "tactical_variant": "skirmish",
+    "side_names": {
+      "0": "Rzeczpospolita",
+      "1": "Szwecja"
+    },
+    "status": "Exploratory schematic scenario, not a reproduction of Petro or a validated historical reconstruction.",
+    "assumptions": [
+      "Reduced runs sample force composition; agents are not ten-person squads and losses must not be multiplied by ten.",
+      "Coordinates, frontage, group splits and order times are author assumptions; map is not georeferenced.",
+      "Open field only; siege, town, river and terrain elevations are outside this scenario.",
+      "All Commonwealth cavalry is approximated as hussars; mixed cavalry composition is omitted.",
+      "Gun proxies use single-target instantaneous ranged attacks; no crews, splash, scatter or ballistics.",
+      "Position fire is not caracole; skirmish changes only keepDistance and is not the full Petro alternative.",
+      "No endurance, armour, lance breakage, regrouped charges or coordinated volleys.",
+      "Numeric profiles are working hypotheses in metres/seconds, not Petro table values or historical measurements.",
+      "No scripted winner, forced rout or historical casualty targets."
+    ]
+  }
+}

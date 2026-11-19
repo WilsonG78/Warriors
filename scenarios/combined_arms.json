@@ -1,0 +1,219 @@
+{
+  "format_version": 1,
+  "name": "combined-arms",
+  "seed": 42,
+  "dt": 0.1,
+  "duration": 90,
+  "sample_interval": 1,
+  "command_delay": 0.5,
+  "report_interval": 1,
+  "break_fraction": 0.5,
+  "trajectory": true,
+  "map": {
+    "width": 100,
+    "height": 80,
+    "obstacles": [
+      {
+        "type": "wall",
+        "x": 49,
+        "y": 30,
+        "width": 2,
+        "height": 20
+      }
+    ]
+  },
+  "profile": {
+    "radius": 0.3,
+    "speed": 1.2,
+    "turnRate": 2,
+    "perception": 12,
+    "range": 1.15,
+    "attackInterval": 1.5,
+    "hitProbability": 0.12,
+    "attackArc": 2.1,
+    "initialMorale": 0.85,
+    "panicThreshold": 0.25,
+    "rallyThreshold": 0.55,
+    "rallyTime": 8,
+    "fatigueMove": 0.008,
+    "fatigueFight": 0.015,
+    "fatigueRecover": 0.012,
+    "moraleRecover": 0.012,
+    "casualtyShock": 0.12,
+    "flankStress": 0.055,
+    "fleeingStress": 0.06,
+    "fatigueStress": 0.012,
+    "supportRecovery": 0.006
+  },
+  "units": [
+    {
+      "id": 0,
+      "side": 0,
+      "name": "infantry",
+      "profile": "infantry",
+      "count": 12,
+      "columns": 4,
+      "spacing": 0.85,
+      "position": [
+        30,
+        20
+      ],
+      "orientation": 0,
+      "rally": [
+        3,
+        20
+      ]
+    },
+    {
+      "id": 1,
+      "side": 1,
+      "name": "cavalry",
+      "profile": "cavalry",
+      "count": 12,
+      "columns": 4,
+      "spacing": 1.5,
+      "position": [
+        70,
+        20
+      ],
+      "orientation": 3.141592653589793,
+      "rally": [
+        97,
+        20
+      ]
+    },
+    {
+      "id": 2,
+      "side": 0,
+      "name": "archer",
+      "profile": "archer",
+      "count": 12,
+      "columns": 4,
+      "spacing": 0.85,
+      "position": [
+        30,
+        60
+      ],
+      "orientation": 0,
+      "rally": [
+        3,
+        60
+      ]
+    },
+    {
+      "id": 3,
+      "side": 1,
+      "name": "mounted_archer",
+      "profile": "mounted_archer",
+      "count": 12,
+      "columns": 4,
+      "spacing": 1.5,
+      "position": [
+        70,
+        60
+      ],
+      "orientation": 3.141592653589793,
+      "rally": [
+        97,
+        60
+      ]
+    }
+  ],
+  "orders": [
+    {
+      "unit": 0,
+      "type": "Engage",
+      "target": [
+        70,
+        20
+      ],
+      "time": 0
+    },
+    {
+      "unit": 1,
+      "type": "Engage",
+      "target": [
+        30,
+        20
+      ],
+      "time": 0
+    },
+    {
+      "unit": 2,
+      "type": "Engage",
+      "target": [
+        70,
+        60
+      ],
+      "time": 0
+    },
+    {
+      "unit": 3,
+      "type": "Engage",
+      "target": [
+        30,
+        60
+      ],
+      "time": 0
+    }
+  ],
+  "diagnostics": false,
+  "profiles": {
+    "infantry": {},
+    "archer": {
+      "attributes": {
+        "perception": 35
+      },
+      "ranged": {
+        "minRange": 3,
+        "range": 30,
+        "preferredRange": 20,
+        "interval": 2.5,
+        "hitProbability": 0.15,
+        "ammunition": 12
+      }
+    },
+    "cavalry": {
+      "attributes": {
+        "radius": 0.6,
+        "speed": 4,
+        "turnRate": 1,
+        "perception": 20
+      },
+      "melee": {
+        "range": 1.6,
+        "interval": 1.8,
+        "hitProbability": 0.16
+      },
+      "mounted": {
+        "acceleration": 2,
+        "chargeMinSpeed": 2.5,
+        "chargeHitBonus": 0.2
+      }
+    },
+    "mounted_archer": {
+      "attributes": {
+        "radius": 0.6,
+        "speed": 3.5,
+        "turnRate": 1,
+        "perception": 35
+      },
+      "melee": {
+        "range": 1.6
+      },
+      "ranged": {
+        "minRange": 3,
+        "range": 30,
+        "preferredRange": 20,
+        "interval": 3,
+        "hitProbability": 0.12,
+        "ammunition": 12
+      },
+      "mounted": {
+        "acceleration": 2,
+        "chargeMinSpeed": 2.5,
+        "chargeHitBonus": 0.1
+      }
+    }
+  }
+}

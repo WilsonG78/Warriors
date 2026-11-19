@@ -12,8 +12,10 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("action", choices=("build", "run"))
+    parser.add_argument("action", choices=("build", "run", "test"))
     parser.add_argument("--config", choices=("Debug", "Release"), default="Debug")
+    parser.add_argument("--scenario", default="scenarios/open.json")
+    parser.add_argument("--output", default="outputs/open")
     args = parser.parse_args()
 
     cmake = shutil.which("cmake")
@@ -37,7 +39,9 @@ def main() -> int:
 
         if args.action == "run":
             executable = build_dir / ("warriors.exe" if sys.platform == "win32" else "warriors")
-            subprocess.run([str(executable)], cwd=ROOT, check=True)
+            subprocess.run([str(executable), args.scenario, args.output], cwd=ROOT, check=True)
+        if args.action == "test":
+            subprocess.run([cmake, "--build", str(build_dir), "--target", "test"], cwd=ROOT, check=True)
     except subprocess.CalledProcessError as error:
         return error.returncode if error.returncode > 0 else 1
     except OSError as error:

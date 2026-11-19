@@ -1,0 +1,622 @@
+{
+  "format_version": 1,
+  "name": "walls-and-trenches",
+  "seed": 42,
+  "dt": 0.1,
+  "duration": 120,
+  "sample_interval": 1,
+  "command_delay": 0.5,
+  "report_interval": 1,
+  "break_fraction": 0.5,
+  "trajectory": true,
+  "map": {
+    "width": 100,
+    "height": 80,
+    "obstacles": [
+      {
+        "type": "wall",
+        "x": 48,
+        "y": 10,
+        "width": 2,
+        "height": 27
+      },
+      {
+        "type": "wall",
+        "x": 48,
+        "y": 43,
+        "width": 2,
+        "height": 27
+      },
+      {
+        "type": "trench",
+        "x": 58,
+        "y": 22,
+        "width": 3,
+        "height": 12
+      },
+      {
+        "type": "trench",
+        "x": 58,
+        "y": 46,
+        "width": 3,
+        "height": 12
+      }
+    ]
+  },
+  "profile": {
+    "radius": 0.3,
+    "speed": 1.2,
+    "turnRate": 2,
+    "perception": 12,
+    "range": 1.15,
+    "attackInterval": 1.5,
+    "hitProbability": 0.12,
+    "attackArc": 2.1,
+    "initialMorale": 0.85,
+    "panicThreshold": 0.25,
+    "rallyThreshold": 0.55,
+    "rallyTime": 8,
+    "fatigueMove": 0.008,
+    "fatigueFight": 0.015,
+    "fatigueRecover": 0.012,
+    "moraleRecover": 0.012,
+    "casualtyShock": 0.12,
+    "flankStress": 0.055,
+    "fleeingStress": 0.06,
+    "fatigueStress": 0.012,
+    "supportRecovery": 0.006
+  },
+  "units": [
+    {
+      "id": 0,
+      "side": 0,
+      "name": "West",
+      "count": 100,
+      "columns": 10,
+      "spacing": 0.85,
+      "position": [
+        25,
+        40
+      ],
+      "orientation": 0,
+      "rally": [
+        3,
+        40
+      ]
+    },
+    {
+      "id": 1,
+      "side": 1,
+      "name": "East",
+      "count": 100,
+      "columns": 10,
+      "spacing": 0.85,
+      "position": [
+        75,
+        40
+      ],
+      "orientation": 3.141592653589793,
+      "rally": [
+        97,
+        40
+      ]
+    }
+  ],
+  "orders": [
+    {
+      "unit": 0,
+      "type": "Engage",
+      "target": [
+        65,
+        40
+      ],
+      "time": 0
+    },
+    {
+      "unit": 1,
+      "type": "Engage",
+      "target": [
+        35,
+        40
+      ],
+      "time": 0
+    }
+  ],
+  "parameter_metadata": {
+    "/format_version": {
+      "unit": "1",
+      "origin": "technical parameter",
+      "uncertainty_range": null,
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/seed": {
+      "unit": "1",
+      "origin": "technical parameter",
+      "uncertainty_range": null,
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/dt": {
+      "unit": "s",
+      "origin": "technical parameter",
+      "uncertainty_range": null,
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/duration": {
+      "unit": "s",
+      "origin": "technical parameter",
+      "uncertainty_range": null,
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/sample_interval": {
+      "unit": "s",
+      "origin": "technical parameter",
+      "uncertainty_range": null,
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/command_delay": {
+      "unit": "s",
+      "origin": "technical parameter",
+      "uncertainty_range": null,
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/report_interval": {
+      "unit": "s",
+      "origin": "technical parameter",
+      "uncertainty_range": null,
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/break_fraction": {
+      "unit": "1",
+      "origin": "technical parameter",
+      "uncertainty_range": null,
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/map/width": {
+      "unit": "m",
+      "origin": "model assumption",
+      "uncertainty_range": [
+        80.0,
+        120.0
+      ],
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/map/height": {
+      "unit": "m",
+      "origin": "model assumption",
+      "uncertainty_range": [
+        64.0,
+        96.0
+      ],
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/profile/radius": {
+      "unit": "m",
+      "origin": "model assumption",
+      "uncertainty_range": [
+        0.24,
+        0.36
+      ],
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/profile/speed": {
+      "unit": "m/s",
+      "origin": "model assumption",
+      "uncertainty_range": [
+        0.96,
+        1.44
+      ],
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/profile/turnRate": {
+      "unit": "rad/s",
+      "origin": "model assumption",
+      "uncertainty_range": [
+        1.6,
+        2.4
+      ],
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/profile/perception": {
+      "unit": "m",
+      "origin": "model assumption",
+      "uncertainty_range": [
+        9.600000000000001,
+        14.399999999999999
+      ],
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/profile/range": {
+      "unit": "m",
+      "origin": "model assumption",
+      "uncertainty_range": [
+        0.9199999999999999,
+        1.38
+      ],
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/profile/attackInterval": {
+      "unit": "s",
+      "origin": "model assumption",
+      "uncertainty_range": [
+        1.2000000000000002,
+        1.7999999999999998
+      ],
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/profile/hitProbability": {
+      "unit": "1",
+      "origin": "model assumption",
+      "uncertainty_range": [
+        0.096,
+        0.144
+      ],
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/profile/attackArc": {
+      "unit": "rad",
+      "origin": "model assumption",
+      "uncertainty_range": [
+        1.6800000000000002,
+        2.52
+      ],
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/profile/initialMorale": {
+      "unit": "1",
+      "origin": "model assumption",
+      "uncertainty_range": [
+        0.68,
+        1.02
+      ],
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/profile/panicThreshold": {
+      "unit": "1",
+      "origin": "model assumption",
+      "uncertainty_range": [
+        0.2,
+        0.3
+      ],
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/profile/rallyThreshold": {
+      "unit": "1",
+      "origin": "model assumption",
+      "uncertainty_range": [
+        0.44000000000000006,
+        0.66
+      ],
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/profile/rallyTime": {
+      "unit": "s",
+      "origin": "model assumption",
+      "uncertainty_range": [
+        6.4,
+        9.6
+      ],
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/profile/fatigueMove": {
+      "unit": "1/s",
+      "origin": "model assumption",
+      "uncertainty_range": [
+        0.0064,
+        0.0096
+      ],
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/profile/fatigueFight": {
+      "unit": "1/s",
+      "origin": "model assumption",
+      "uncertainty_range": [
+        0.012,
+        0.018
+      ],
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/profile/fatigueRecover": {
+      "unit": "1/s",
+      "origin": "model assumption",
+      "uncertainty_range": [
+        0.009600000000000001,
+        0.0144
+      ],
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/profile/moraleRecover": {
+      "unit": "1/s",
+      "origin": "model assumption",
+      "uncertainty_range": [
+        0.009600000000000001,
+        0.0144
+      ],
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/profile/casualtyShock": {
+      "unit": "1",
+      "origin": "model assumption",
+      "uncertainty_range": [
+        0.096,
+        0.144
+      ],
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/profile/flankStress": {
+      "unit": "1/s",
+      "origin": "model assumption",
+      "uncertainty_range": [
+        0.044000000000000004,
+        0.066
+      ],
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/profile/fleeingStress": {
+      "unit": "1/s",
+      "origin": "model assumption",
+      "uncertainty_range": [
+        0.048,
+        0.072
+      ],
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/profile/fatigueStress": {
+      "unit": "1/s",
+      "origin": "model assumption",
+      "uncertainty_range": [
+        0.009600000000000001,
+        0.0144
+      ],
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/profile/supportRecovery": {
+      "unit": "1/s",
+      "origin": "model assumption",
+      "uncertainty_range": [
+        0.0048000000000000004,
+        0.0072
+      ],
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/units/0/id": {
+      "unit": "1",
+      "origin": "technical parameter",
+      "uncertainty_range": null,
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/units/0/side": {
+      "unit": "1",
+      "origin": "technical parameter",
+      "uncertainty_range": null,
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/units/0/count": {
+      "unit": "1",
+      "origin": "model assumption",
+      "uncertainty_range": [
+        80.0,
+        120.0
+      ],
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/units/0/columns": {
+      "unit": "1",
+      "origin": "model assumption",
+      "uncertainty_range": [
+        8.0,
+        12.0
+      ],
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/units/0/spacing": {
+      "unit": "m",
+      "origin": "model assumption",
+      "uncertainty_range": [
+        0.68,
+        1.02
+      ],
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/units/0/position/0": {
+      "unit": "m",
+      "origin": "model assumption",
+      "uncertainty_range": [
+        20.0,
+        30.0
+      ],
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/units/0/position/1": {
+      "unit": "m",
+      "origin": "model assumption",
+      "uncertainty_range": [
+        32.0,
+        48.0
+      ],
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/units/0/orientation": {
+      "unit": "rad",
+      "origin": "model assumption",
+      "uncertainty_range": [
+        0.0,
+        0.0
+      ],
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/units/0/rally/0": {
+      "unit": "m",
+      "origin": "model assumption",
+      "uncertainty_range": [
+        2.4000000000000004,
+        3.5999999999999996
+      ],
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/units/0/rally/1": {
+      "unit": "m",
+      "origin": "model assumption",
+      "uncertainty_range": [
+        32.0,
+        48.0
+      ],
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/units/1/id": {
+      "unit": "1",
+      "origin": "technical parameter",
+      "uncertainty_range": null,
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/units/1/side": {
+      "unit": "1",
+      "origin": "technical parameter",
+      "uncertainty_range": null,
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/units/1/count": {
+      "unit": "1",
+      "origin": "model assumption",
+      "uncertainty_range": [
+        80.0,
+        120.0
+      ],
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/units/1/columns": {
+      "unit": "1",
+      "origin": "model assumption",
+      "uncertainty_range": [
+        8.0,
+        12.0
+      ],
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/units/1/spacing": {
+      "unit": "m",
+      "origin": "model assumption",
+      "uncertainty_range": [
+        0.68,
+        1.02
+      ],
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/units/1/position/0": {
+      "unit": "m",
+      "origin": "model assumption",
+      "uncertainty_range": [
+        60.0,
+        90.0
+      ],
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/units/1/position/1": {
+      "unit": "m",
+      "origin": "model assumption",
+      "uncertainty_range": [
+        32.0,
+        48.0
+      ],
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/units/1/orientation": {
+      "unit": "rad",
+      "origin": "model assumption",
+      "uncertainty_range": [
+        2.5132741228718345,
+        3.7699111843077517
+      ],
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/units/1/rally/0": {
+      "unit": "m",
+      "origin": "model assumption",
+      "uncertainty_range": [
+        77.60000000000001,
+        116.39999999999999
+      ],
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/units/1/rally/1": {
+      "unit": "m",
+      "origin": "model assumption",
+      "uncertainty_range": [
+        32.0,
+        48.0
+      ],
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/orders/0/unit": {
+      "unit": "1",
+      "origin": "model assumption",
+      "uncertainty_range": [
+        0.0,
+        0.0
+      ],
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/orders/0/target/0": {
+      "unit": "m",
+      "origin": "model assumption",
+      "uncertainty_range": [
+        52.0,
+        78.0
+      ],
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/orders/0/target/1": {
+      "unit": "m",
+      "origin": "model assumption",
+      "uncertainty_range": [
+        32.0,
+        48.0
+      ],
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/orders/0/time": {
+      "unit": "s",
+      "origin": "model assumption",
+      "uncertainty_range": [
+        0.0,
+        0.0
+      ],
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/orders/1/unit": {
+      "unit": "1",
+      "origin": "model assumption",
+      "uncertainty_range": [
+        0.8,
+        1.2
+      ],
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/orders/1/target/0": {
+      "unit": "m",
+      "origin": "model assumption",
+      "uncertainty_range": [
+        28.0,
+        42.0
+      ],
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/orders/1/target/1": {
+      "unit": "m",
+      "origin": "model assumption",
+      "uncertainty_range": [
+        32.0,
+        48.0
+      ],
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    },
+    "/orders/1/time": {
+      "unit": "s",
+      "origin": "model assumption",
+      "uncertainty_range": [
+        0.0,
+        0.0
+      ],
+      "rationale": "Demonstrator setting; not a historical estimate. Range is for sensitivity experiments, not a confidence interval."
+    }
+  }
+}
